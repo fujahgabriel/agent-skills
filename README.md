@@ -18,7 +18,7 @@ npx skills add fujahgabriel/agent-skills --skill frontend-unslop
 
 | Skill | Description |
 | --- | --- |
-| [`frontend-unslop`](skills/frontend-unslop/SKILL.md) | 40 practical frontend UI hygiene rules distilled from `@gkurttech`'s *How to unslop your UI* (Parts 1–4), plus a two-pass audit workflow and pre-PR checklist. |
+| [`frontend-unslop`](skills/frontend-unslop/SKILL.md) | 50 practical frontend UI hygiene rules distilled from `@gkurttech`'s *How to unslop your UI* (Parts 1–5), plus a two-pass audit workflow and pre-PR checklist. |
 
 ## License
 
